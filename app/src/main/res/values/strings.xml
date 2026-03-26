@@ -1,0 +1,12 @@
+﻿<resources>
+    <string name="app_name">Snake Android</string>
+    <string name="score_default">分数：0</string>
+    <string name="score_format">分数：%1$d</string>
+    <string name="status_ready">点击方向键开始</string>
+    <string name="status_running">游戏进行中</string>
+    <string name="status_game_over">游戏结束，点击重新开始</string>
+    <string name="toast_game_over">游戏结束，得分 %1$d</string>
+    <string name="hint_ready">按方向键开始</string>
+    <string name="hint_game_over">Game Over · 点击重新开始</string>
+    <string name="restart">重新开始</string>
+</resources>

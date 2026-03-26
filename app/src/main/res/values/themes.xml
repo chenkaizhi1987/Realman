@@ -1,0 +1,10 @@
+﻿<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SnakeAndroid" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/snake_green</item>
+        <item name="colorPrimaryContainer">@color/snake_green_dark</item>
+        <item name="colorSecondary">@color/snake_accent</item>
+        <item name="android:statusBarColor">@color/snake_green_dark</item>
+        <item name="android:navigationBarColor">@color/snake_bg</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>
